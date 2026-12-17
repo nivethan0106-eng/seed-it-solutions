@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.10-check-odd-or-even-number",
       "lastSolvedAt": "2026-12-17T14:16:22.102Z"
+    },
+    "Q0.3": {
+      "questionId": "Q0.3",
+      "title": "Print Percent Symbols",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.3-print-percent-symbols",
+      "lastSolvedAt": "2026-12-17T14:16:30.024Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T14:16:22.103Z"
+  "lastSynced": "2026-12-17T14:16:30.024Z"
 }
